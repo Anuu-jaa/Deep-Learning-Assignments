@@ -1,6 +1,6 @@
 Assignment 3
 
-# Practical 3: Forward Propagation and Backpropagation using TensorFlow/Keras
+#Forward Propagation and Backpropagation using TensorFlow/Keras
 
 ## Project Overview
 This practical demonstrates forward propagation and backpropagation using a neural network implemented with TensorFlow/Keras. It also analyzes how different learning rates and numbers of epochs affect model performance.
@@ -77,8 +77,3 @@ Epoch values:
 - Epoch comparison table
 - Epoch vs accuracy graph
 
-## Author
-Name: [Your Name]  
-Department: CSE-AI  
-Subject: Deep Learning  
-Practical No.: 3
