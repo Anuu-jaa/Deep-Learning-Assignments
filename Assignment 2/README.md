@@ -1,6 +1,6 @@
 Assignment 2
 
-# Practical 2: Multilayer Perceptron for Classification
+# Multilayer Perceptron for Classification
 
 ## Project Overview
 This practical implements a Multilayer Perceptron (MLP) neural network for classification using the Wine dataset. The model is trained to classify wine samples into different categories based on their chemical properties.
@@ -72,8 +72,3 @@ Multilayer Perceptron with:
 - Classification report
 - Training loss graph
 
-## Author
-Name: [Your Name]  
-Department: CSE-AI  
-Subject: Deep Learning  
-Practical No.: 2
