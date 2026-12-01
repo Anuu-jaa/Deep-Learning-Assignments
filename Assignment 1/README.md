@@ -1,6 +1,6 @@
 Assignment 1
 
-# Practical 1: TensorFlow/Keras Installation and Data Preprocessing
+# TensorFlow/Keras Installation and Data Preprocessing
 
 ## Project Overview
 This practical demonstrates the installation and configuration of TensorFlow/Keras in Google Colab. It covers data loading, preprocessing, normalization, visualization and implementation of a basic neural network.
@@ -62,8 +62,3 @@ Both datasets contain 28 × 28 grayscale images belonging to 10 classes.
 - Test accuracy and loss
 - Saved model files
 
-## Author
-Name: [Your Name]  
-Department: CSE-AI  
-Subject: Deep Learning  
-Practical No.: 1
